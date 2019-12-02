@@ -30,7 +30,9 @@ We offer official customer support only via email to contact@geph.io
 
 # Non-cooperation policy
 
-We will never disclose to any third party any non-public information on our users, unless legally compelled to under the laws of the Republic of Estonia. Any such legal requests will be documented in as much detail as legally possible. As of December 1, 2019, no such requests have ever been made.
+We will never disclose to any third party any non-public information on our users, unless legally compelled to under the laws of the Republic of Estonia. Any such legal requests will be documented in as much detail as legally possible. 
+
+**As of December 1, 2019, no such requests have ever been received.**
 
 We will not in any circumstance allow third parties access to our servers.
 
