@@ -4,7 +4,7 @@ By using or paying for Gephyra OÜ's Geph service, you agree to these terms. Any
 
 ## The service
 
-Geph uses `niaucchi4`, a custom open-source protocol, to tunnel traffic through a variety of recognition-resistant protocols in order to circumvent Internet censorship systems, such as China's "Great Firewall". It also protects personal information with the use of encryption and masks user metadata by hiding the user's IP address and replacing it with one of ours.
+Geph uses a custom open-source architecture to tunnel traffic through a variety of recognition-resistant protocols in order to circumvent Internet censorship systems, such as China's "Great Firewall". It also protects personal information with the use of encryption and masks user metadata by hiding the user's IP address and replacing it with one of ours.
 
 To protect ourselves, our customers, and the quality of our service, we block the following TCP ports:
 - Port 25 to prevent email spam
