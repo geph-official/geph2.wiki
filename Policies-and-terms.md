@@ -81,7 +81,6 @@ We store a list of all payment activity per user, which does not contain any inf
  invoiceid |     createtime      | paid | amount | currency |  id  | plan |     planexpiry      
 -----------+---------------------+------+--------+----------+------+------+---------------------
         74 | 2018-07-17 12:07:18 | t    |    500 | EUR      |    3 | plus | 2018-08-16 22:37:18
-
 ```
 
 ## What we NEVER store
@@ -95,5 +94,3 @@ We never log any of the following information:
 - Connection statistics
 
 - IP addresses
-
-- 
