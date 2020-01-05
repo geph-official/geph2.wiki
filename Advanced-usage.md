@@ -86,3 +86,11 @@ client$ geph-client -singleHop XXXXXXXXXXXXXXXXXXXX@my-server.example.com:23456
 Specify your single-hop server as `PK@host:port`.
 
 `-socksAddr`, `-httpAddr`, `-dnsAddr`, and `-statsAddr` work as you expect. You can now use Geph as you normally would.
+
+### Benchmark
+
+Geph's UDP mode performs exceptionally well in bad network conditions. Here are some benchmarks:
+
+|      | Geph | ShadowSocks |
+|------|------|-------------|
+|*China Telecom, Chengdu* | 3772 KB/s | 420 KB/s |
