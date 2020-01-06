@@ -93,4 +93,4 @@ Geph's UDP mode performs exceptionally well in bad network conditions. Here are 
 
 |      | Geph | ShadowSocks |
 |------|------|-------------|
-|*China Telecom, Chengdu* | 3772 KB/s | 420 KB/s |
+|*China Telecom, Chengdu <-> NTT, Tokyo* | 3772 KB/s | 420 KB/s |
