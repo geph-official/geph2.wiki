@@ -15,10 +15,6 @@
 - **HTTP/HTTPS:** `localhost:9910` *或*
 - **SOCKS5:** `localhost:9909`
 
-## 手机上打开软件，出现白屏
-
-这经常出现于比较旧的中国产手机，是因为系统内置的Webview太旧。没有Google Play的话需要手动到第三方网站更新，比如[APKMirror](https://www.apkmirror.com/apk/google-inc/android-system-webview/)（注：我们与这网站不相关）
-
 ## Windows 7上，出现黑屏
 
 这是因为.NET Framework 4太旧了。请到[微软官网](https://dotnet.microsoft.com/download/thank-you/net48)更新。
