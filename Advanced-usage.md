@@ -11,12 +11,12 @@ To follow this guide, you'll want to have the latest version of `geph-client`. Y
 The easiest way of doing so is by using `binaries.geph.io`. For example, on Linux AMD64 do:
 
 ```
-client$ curl https://binaries.geph.io/geph-client-linux-amd64-v0.18.14 > /usr/local/bin/geph-client
+client$ curl https://binaries.geph.io/geph-client-linux-amd64-v0.20.2 > /usr/local/bin/geph-client
 
-server$ curl https://binaries.geph.io/geph-exit-linux-amd64-v0.18.14 > /usr/local/bin/geph-exit
+server$ curl https://binaries.geph.io/geph-exit-linux-amd64-v0.20.2 > /usr/local/bin/geph-exit
 ```
 
-The full list of binaries, including Windows and Mac builds, can also be seen on [GitHub](https://github.com/geph-official/gephng-binaries/tree/master/build). Download **v0.14.1** or above for this guide.
+The full list of binaries, including Windows and Mac builds, can also be seen on [GitHub](https://github.com/geph-official/gephng-binaries/tree/master/build). Download **v0.20.2** or above for this guide.
 
 You can also [clone the Geph2 repo](https://github.com/geph-official/geph2) and compile `cmd/geph-client` and `cmd/geph-server` by itself using `go build`. Dependencies should be installed automatically.
 
@@ -37,7 +37,7 @@ client$ geph-client -username "...." \
            -exitKey c1b74b5d47286d97dd6a56ec574488775210ca7e44da506c011b17764660a34a
 ```
 
-**You must specify the correct -exitKey for each exit server**. This can be found in the [GUI source code](https://github.com/geph-official/gephgui/blob/master/src/pages/exitList.js).
+**You must specify the correct -exitKey for each exit server**. This can be found in the [GUI source code](https://github.com/geph-official/gephgui/blob/master/src/fragments/exitList.ts).
 
 `geph-client` by default opens the following local ports:
 
